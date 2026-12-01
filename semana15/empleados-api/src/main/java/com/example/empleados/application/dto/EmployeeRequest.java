@@ -1,0 +1,6 @@
+package com.example.empleados.application.dto;
+
+import java.math.BigDecimal;
+
+public record EmployeeRequest(String name, String email, String department, BigDecimal salary) {
+}
